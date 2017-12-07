@@ -1,6 +1,6 @@
 Find the latest stable release here: https://github.com/Adoah/DiscordCustomRichPresence/releases.
 
-From there, either download the 64bit or 32bit zip file, unzip it and copy all the files and folders found inside it into a separate folder.
+From there, either download the 64bit or 32bit zip file, unzip it and copy the .exe file in \bin.
 
 Go to https://discordapp.com/developers/applications/me. Click “new app”.
 
